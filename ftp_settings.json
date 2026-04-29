@@ -1,0 +1,13 @@
+{
+  "port": 2121,
+  "root_dir": "C:\\",
+  "max_connections": 10,
+  "timeout": 300,
+  "allow_anonymous": true,
+  "enable_tls": true,
+  "rate_limit": 0,
+  "allowed_ips": "*",
+  "default_permissions": "elradfmw",
+  "users": {},
+  "theme": "light"
+}
